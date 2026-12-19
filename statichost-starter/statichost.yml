@@ -1,0 +1,5 @@
+# Statichost build config.
+# A dot means "repository root": the repo is published as-is, no build step.
+# ProxyList Gen adds each generated link as its own folder, e.g.
+#   studies1/index.html -> https://<your-site>.statichost.page/studies1/
+public: .
